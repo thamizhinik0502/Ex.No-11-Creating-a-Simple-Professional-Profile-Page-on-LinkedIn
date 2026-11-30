@@ -37,5 +37,9 @@ The screen below shows a sample completed LinkedIn profile page, illustrating ho
 A simple, professional LinkedIn profile page is created, containing a profile photo, background banner, headline, About summary, Education, Experience, and Skills sections, and is ready to be shared through a public profile link.
 ## RESULT
 Thus, a simple and professional profile page was successfully created on LinkedIn, with all essential sections filled in correctly and the profile made ready for sharing.
+
+# Linkedin profile link:
+https://www.linkedin.com/in/bharani-narayanan-974866380/
+
 ## CONCLUSION
 In conclusion, creating a LinkedIn profile is a simple but important step in building a professional online identity. By filling in accurate details across the Photo, Headline, About, Education, Experience, and Skills sections, students and faculty can present themselves professionally to recruiters, peers, and the wider academic and industry community.
